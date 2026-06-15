@@ -1,0 +1,20 @@
+{
+  "name": "create-expo-webview",
+  "version": "1.2.0",
+  "description": "Crie um app mobile a partir de qualquer site em segundos",
+  "main": "bin/index.js",
+  "bin": {
+    "create-expo-webview": "bin/index.js"
+  },
+  "keywords": ["expo", "react-native", "webview", "cli", "scaffold", "mobile", "app"],
+  "author": "eltobsjr",
+  "license": "MIT",
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ]
+}
