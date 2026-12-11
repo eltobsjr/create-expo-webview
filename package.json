@@ -1,20 +1,38 @@
 {
   "name": "create-expo-webview",
-  "version": "1.2.0",
-  "description": "Crie um app mobile a partir de qualquer site em segundos",
-  "main": "bin/index.js",
-  "bin": {
-    "create-expo-webview": "bin/index.js"
-  },
-  "keywords": ["expo", "react-native", "webview", "cli", "scaffold", "mobile", "app"],
-  "author": "eltobsjr",
+  "version": "2.0.0",
+  "description": "Transforme um site em um app Android/iOS com Expo, em um comando",
+  "keywords": [
+    "expo",
+    "react-native",
+    "webview",
+    "cli",
+    "scaffold",
+    "mobile",
+    "app"
+  ],
   "license": "MIT",
-  "dependencies": {
-    "prompts": "^2.4.2"
+  "author": "eltobsjr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eltobsjr/create-expo-webview.git"
+  },
+  "bugs": "https://github.com/eltobsjr/create-expo-webview/issues",
+  "bin": {
+    "create-expo-webview": "bin/create-expo-webview.js"
   },
   "files": [
     "bin",
     "src",
-    "templates"
-  ]
+    "template"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2"
+  }
 }
